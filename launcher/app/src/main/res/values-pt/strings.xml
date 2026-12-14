@@ -10,6 +10,12 @@
     <string name="not_connected">Sem sinal</string>
     <string name="live_tv">TV ao Vivo</string>
     <string name="no_inputs">Nenhuma entrada encontrada</string>
+    <string name="edit_dock">Editar Dock</string>
+    <string name="dock_hint">Pressione OK em um item fixado para remover · OK em um app abaixo para fixar · Voltar para sair</string>
+    <string name="dock_full">O dock está cheio — remova um item primeiro</string>
+    <string name="empty_slot">Vazio · adicionar app</string>
+    <string name="pinned_section">Fixados — barra de dock na tela inicial</string>
+    <string name="all_apps_section">Todos os aplicativos</string>
     <string name="nlrc_brand">Início</string>
     <string name="nlrc_tagline">Smart TV</string>
     <string name="nlrc_founder">Apple TV Minimal</string>

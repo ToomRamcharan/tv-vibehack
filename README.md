@@ -127,6 +127,7 @@ adb shell settings put secure accessibility_enabled 1
 |---|---|
 | [`launcher/`](launcher/) | Native Android TV launcher with Apple tvOS aesthetics, D-pad navigation, ambient glow, and Direct Boot awareness. |
 | [`launcher/.../HomeKeyService.java`](launcher/app/src/main/java/com/gathin/tvhome/HomeKeyService.java) | Fail-safe Accessibility Service intercepting Home button and sponsored hotkeys. |
+| [`launcher/.../DockEditorActivity.java`](launcher/app/src/main/java/com/gathin/tvhome/DockEditorActivity.java) | On-TV dock editor (MENU key or long-press Settings) with persisted pin order. |
 | [`launcher/.../HdmiHelper.java`](launcher/app/src/main/java/com/gathin/tvhome/HdmiHelper.java) | Direct Realtek / Android TV hardware passthrough input launcher. |
 | [`launcher/.../PenDriveActivity.java`](launcher/app/src/main/java/com/gathin/tvhome/PenDriveActivity.java) | Media viewer card UI for offline TV storage / USB playback. |
 | [`launcher/.../VideoPlayerActivity.java`](launcher/app/src/main/java/com/gathin/tvhome/VideoPlayerActivity.java) | Hardware-accelerated full-screen player with remote seek HUD and episode switching. |
@@ -137,7 +138,10 @@ adb shell settings put secure accessibility_enabled 1
 
 ## 📖 Deep Dive Hardware Case Studies
 - [Acer V Pro 32" QLED (Android 14 API 34, Realtek RTD, MOKA R3G)](examples/acer-v-pro-32-qled/README.md)
+- [TCL Smart TV Pro (Android 14 Google TV, MediaTek MT9618)](examples/tcl-smart-tv-pro/README.md)
 - [Xiaomi Mi TV 4A (PatchWall Debloat)](examples/xiaomi-mi-tv-4a/README.md)
+- [Xiaomi MiTV4X Native HDMI Input Chooser (Android 6 / API 23)](examples/xiaomi-mi-tv-4x-input-picker/README.md)
+- [Xiaomi MiTV4X / MStar Speaker Volume Sync (Android 6 / API 23)](examples/xiaomi-mi-tv-4x-speaker-sync/README.md)
 
 ---
 
