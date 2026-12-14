@@ -147,4 +147,4 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for details.
 
 ## 📄 License
 This project is licensed under the [MIT License](LICENSE).
-Outfit typeface licensed under SIL Open Font License.
+Outfit typeface licensed under the SIL Open Font License 1.1 (see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) and [launcher/FONT-LICENSE-OFL.txt](launcher/FONT-LICENSE-OFL.txt)).
