@@ -19,6 +19,9 @@
     <style name="FontOutfitW700" parent="FontOutfit">
         <item name="android:fontVariationSettings">\'wght\' 700</item>
     </style>
+    <style name="FontOutfitW800" parent="FontOutfit">
+        <item name="android:fontVariationSettings">\'wght\' 800</item>
+    </style>
     <style name="FontOutfitW900" parent="FontOutfit">
         <item name="android:fontVariationSettings">\'wght\' 900</item>
     </style>

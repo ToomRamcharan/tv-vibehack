@@ -18,6 +18,9 @@
     <style name="FontOutfitW700" parent="FontOutfit">
         <item name="android:textStyle">bold</item>
     </style>
+    <style name="FontOutfitW800" parent="FontOutfit">
+        <item name="android:textStyle">bold</item>
+    </style>
     <style name="FontOutfitW900" parent="FontOutfit">
         <item name="android:textStyle">bold</item>
     </style>
